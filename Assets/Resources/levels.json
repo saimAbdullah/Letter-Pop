@@ -1,0 +1,134 @@
+{
+  "levels": [
+    {
+      "letter": "A",
+      "word": "Apple",
+      "sprite": "Apple"
+    },
+    {
+      "letter": "B",
+      "word": "Ball",
+      "sprite": "Ball"
+    },
+    {
+      "letter": "C",
+      "word": "Cat",
+      "sprite": "Cat"
+    },
+    {
+      "letter": "D",
+      "word": "Duck",
+      "sprite": "Duck"
+    },
+    {
+      "letter": "E",
+      "word": "Elephant",
+      "sprite": "Elephant"
+    },
+    {
+      "letter": "F",
+      "word": "Fish",
+      "sprite": "Fish"
+    },
+    {
+      "letter": "G",
+      "word": "Goat",
+      "sprite": "Goat"
+    },
+    {
+      "letter": "H",
+      "word": "Horse",
+      "sprite": "Horse"
+    },
+    {
+      "letter": "I",
+      "word": "Igloo",
+      "sprite": "Igloo"
+    },
+    {
+      "letter": "J",
+      "word": "Joker",
+      "sprite": "Joker"
+    },
+    {
+      "letter": "K",
+      "word": "Kite",
+      "sprite": "Kite"
+    },
+    {
+      "letter": "L",
+      "word": "Lemon",
+      "sprite": "Lemon"
+    },
+    {
+      "letter": "M",
+      "word": "Melon",
+      "sprite": "Melon"
+    },
+    {
+      "letter": "N",
+      "word": "Needle",
+      "sprite": "Needle"
+    },
+    {
+      "letter": "O",
+      "word": "Orange",
+      "sprite": "Orange"
+    },
+    {
+      "letter": "P",
+      "word": "Parrot",
+      "sprite": "Parrot"
+    },
+    {
+      "letter": "Q",
+      "word": "Queen",
+      "sprite": "Queen"
+    },
+    {
+      "letter": "R",
+      "word": "Rope",
+      "sprite": "Rope"
+    },
+    {
+      "letter": "S",
+      "word": "Sandwich",
+      "sprite": "Sandwich"
+    },
+    {
+      "letter": "T",
+      "word": "Tree",
+      "sprite": "Tree"
+    },
+    {
+      "letter": "U",
+      "word": "Umbrella",
+      "sprite": "Umbrella"
+    },
+    {
+      "letter": "V",
+      "word": "Van",
+      "sprite": "Van"
+    },
+    {
+      "letter": "W",
+      "word": "Watch",
+      "sprite": "Watch"
+    },
+    {
+      "letter": "X",
+      "word": "X-Ray",
+      "sprite": "XRay"
+    },
+    {
+      "letter": "Y",
+      "word": "Yak",
+      "sprite": "Yak"
+    },
+    {
+      "letter": "Z",
+      "word": "Zebra",
+      "sprite": "Zebra"
+    }
+  ]
+}

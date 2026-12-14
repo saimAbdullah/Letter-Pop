@@ -1,0 +1,1215 @@
+{
+  "levels": [
+    {
+      "level": 1,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 5,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.0,
+      "bubblesOnScreen": 3,
+      "showPictureHint": true
+    },
+    {
+      "level": 2,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 5,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.028,
+      "bubblesOnScreen": 3,
+      "showPictureHint": true
+    },
+    {
+      "level": 3,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 5,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.055,
+      "bubblesOnScreen": 3,
+      "showPictureHint": true
+    },
+    {
+      "level": 4,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 5,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.083,
+      "bubblesOnScreen": 3,
+      "showPictureHint": true
+    },
+    {
+      "level": 5,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 5,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.11,
+      "bubblesOnScreen": 3,
+      "showPictureHint": true
+    },
+    {
+      "level": 6,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 5,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.138,
+      "bubblesOnScreen": 3,
+      "showPictureHint": true
+    },
+    {
+      "level": 7,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 10,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.166,
+      "bubblesOnScreen": 3,
+      "showPictureHint": false
+    },
+    {
+      "level": 8,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 10,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.193,
+      "bubblesOnScreen": 3,
+      "showPictureHint": false
+    },
+    {
+      "level": 9,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 10,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.221,
+      "bubblesOnScreen": 3,
+      "showPictureHint": false
+    },
+    {
+      "level": 10,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 10,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.248,
+      "bubblesOnScreen": 3,
+      "showPictureHint": false
+    },
+    {
+      "level": 11,
+      "operations": [
+        "subtract"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 5,
+      "subMinResult": 1,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.276,
+      "bubblesOnScreen": 4,
+      "showPictureHint": true
+    },
+    {
+      "level": 12,
+      "operations": [
+        "subtract"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 5,
+      "subMinResult": 1,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.303,
+      "bubblesOnScreen": 4,
+      "showPictureHint": true
+    },
+    {
+      "level": 13,
+      "operations": [
+        "subtract"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 5,
+      "subMinResult": 1,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.331,
+      "bubblesOnScreen": 4,
+      "showPictureHint": false
+    },
+    {
+      "level": 14,
+      "operations": [
+        "subtract"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 5,
+      "subMinResult": 1,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.359,
+      "bubblesOnScreen": 4,
+      "showPictureHint": false
+    },
+    {
+      "level": 15,
+      "operations": [
+        "subtract"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 10,
+      "subMinResult": 1,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.386,
+      "bubblesOnScreen": 4,
+      "showPictureHint": false
+    },
+    {
+      "level": 16,
+      "operations": [
+        "subtract"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 10,
+      "subMinResult": 1,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.414,
+      "bubblesOnScreen": 4,
+      "showPictureHint": false
+    },
+    {
+      "level": 17,
+      "operations": [
+        "subtract"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 10,
+      "subMinResult": 1,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.441,
+      "bubblesOnScreen": 4,
+      "showPictureHint": false
+    },
+    {
+      "level": 18,
+      "operations": [
+        "subtract"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 10,
+      "subMinResult": 1,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.469,
+      "bubblesOnScreen": 4,
+      "showPictureHint": false
+    },
+    {
+      "level": 19,
+      "operations": [
+        "multiply"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [
+        2,
+        3
+      ],
+      "mulFactorMin": 1,
+      "mulFactorMax": 5,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.497,
+      "bubblesOnScreen": 4,
+      "showPictureHint": true
+    },
+    {
+      "level": 20,
+      "operations": [
+        "multiply"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [
+        2,
+        3
+      ],
+      "mulFactorMin": 1,
+      "mulFactorMax": 5,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.524,
+      "bubblesOnScreen": 4,
+      "showPictureHint": true
+    },
+    {
+      "level": 21,
+      "operations": [
+        "multiply"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [
+        2,
+        3
+      ],
+      "mulFactorMin": 1,
+      "mulFactorMax": 5,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.552,
+      "bubblesOnScreen": 5,
+      "showPictureHint": true
+    },
+    {
+      "level": 22,
+      "operations": [
+        "multiply"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [
+        2,
+        3
+      ],
+      "mulFactorMin": 1,
+      "mulFactorMax": 5,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.579,
+      "bubblesOnScreen": 5,
+      "showPictureHint": true
+    },
+    {
+      "level": 23,
+      "operations": [
+        "multiply"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [
+        5,
+        10
+      ],
+      "mulFactorMin": 1,
+      "mulFactorMax": 5,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.607,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 24,
+      "operations": [
+        "multiply"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [
+        5,
+        10
+      ],
+      "mulFactorMin": 1,
+      "mulFactorMax": 5,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.634,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 25,
+      "operations": [
+        "multiply"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [
+        5,
+        10
+      ],
+      "mulFactorMin": 1,
+      "mulFactorMax": 5,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.662,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 26,
+      "operations": [
+        "divide"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [
+        2,
+        3,
+        5
+      ],
+      "divQuotientMin": 1,
+      "divQuotientMax": 5,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.69,
+      "bubblesOnScreen": 5,
+      "showPictureHint": true
+    },
+    {
+      "level": 27,
+      "operations": [
+        "divide"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [
+        2,
+        3,
+        5
+      ],
+      "divQuotientMin": 1,
+      "divQuotientMax": 5,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.717,
+      "bubblesOnScreen": 5,
+      "showPictureHint": true
+    },
+    {
+      "level": 28,
+      "operations": [
+        "divide"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [
+        2,
+        3,
+        5
+      ],
+      "divQuotientMin": 1,
+      "divQuotientMax": 5,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.745,
+      "bubblesOnScreen": 5,
+      "showPictureHint": true
+    },
+    {
+      "level": 29,
+      "operations": [
+        "add",
+        "subtract",
+        "multiply",
+        "divide"
+      ],
+      "addMaxSum": 10,
+      "addMinSum": 0,
+      "subMaxMinuend": 10,
+      "subMinResult": 1,
+      "subMinMinuend": 0,
+      "mulTables": [
+        2,
+        3,
+        5,
+        10
+      ],
+      "mulFactorMin": 1,
+      "mulFactorMax": 5,
+      "divDivisors": [
+        2,
+        3,
+        5
+      ],
+      "divQuotientMin": 1,
+      "divQuotientMax": 5,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.772,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 30,
+      "operations": [
+        "add",
+        "subtract",
+        "multiply",
+        "divide"
+      ],
+      "addMaxSum": 10,
+      "addMinSum": 0,
+      "subMaxMinuend": 10,
+      "subMinResult": 1,
+      "subMinMinuend": 0,
+      "mulTables": [
+        2,
+        3,
+        5,
+        10
+      ],
+      "mulFactorMin": 1,
+      "mulFactorMax": 5,
+      "divDivisors": [
+        2,
+        3,
+        5
+      ],
+      "divQuotientMin": 1,
+      "divQuotientMax": 5,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.8,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 31,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 15,
+      "addMinSum": 6,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.82,
+      "bubblesOnScreen": 5,
+      "showPictureHint": true
+    },
+    {
+      "level": 32,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 15,
+      "addMinSum": 6,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.84,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 33,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 15,
+      "addMinSum": 6,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.86,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 34,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 15,
+      "addMinSum": 6,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.88,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 35,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 20,
+      "addMinSum": 11,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.9,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 36,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 20,
+      "addMinSum": 11,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.92,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 37,
+      "operations": [
+        "add"
+      ],
+      "addMaxSum": 20,
+      "addMinSum": 11,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.94,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 38,
+      "operations": [
+        "subtract"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 15,
+      "subMinResult": 1,
+      "subMinMinuend": 6,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.96,
+      "bubblesOnScreen": 5,
+      "showPictureHint": true
+    },
+    {
+      "level": 39,
+      "operations": [
+        "subtract"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 15,
+      "subMinResult": 1,
+      "subMinMinuend": 6,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 1.98,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 40,
+      "operations": [
+        "subtract"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 15,
+      "subMinResult": 1,
+      "subMinMinuend": 6,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 2.0,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 41,
+      "operations": [
+        "subtract"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 15,
+      "subMinResult": 1,
+      "subMinMinuend": 6,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 2.02,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 42,
+      "operations": [
+        "subtract"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 20,
+      "subMinResult": 1,
+      "subMinMinuend": 11,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 2.04,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 43,
+      "operations": [
+        "subtract"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 20,
+      "subMinResult": 1,
+      "subMinMinuend": 11,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 2.06,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 44,
+      "operations": [
+        "subtract"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 20,
+      "subMinResult": 1,
+      "subMinMinuend": 11,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 2.08,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 45,
+      "operations": [
+        "multiply"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [
+        2,
+        3,
+        4,
+        5,
+        10
+      ],
+      "mulFactorMin": 1,
+      "mulFactorMax": 10,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 2.1,
+      "bubblesOnScreen": 5,
+      "showPictureHint": true
+    },
+    {
+      "level": 46,
+      "operations": [
+        "multiply"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [
+        2,
+        3,
+        4,
+        5,
+        10
+      ],
+      "mulFactorMin": 1,
+      "mulFactorMax": 10,
+      "divDivisors": [],
+      "divQuotientMin": 0,
+      "divQuotientMax": 0,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 2.12,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 47,
+      "operations": [
+        "divide"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [
+        2,
+        3,
+        4,
+        5,
+        10
+      ],
+      "divQuotientMin": 1,
+      "divQuotientMax": 10,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 2.14,
+      "bubblesOnScreen": 5,
+      "showPictureHint": true
+    },
+    {
+      "level": 48,
+      "operations": [
+        "divide"
+      ],
+      "addMaxSum": 0,
+      "addMinSum": 0,
+      "subMaxMinuend": 0,
+      "subMinResult": 0,
+      "subMinMinuend": 0,
+      "mulTables": [],
+      "mulFactorMin": 0,
+      "mulFactorMax": 0,
+      "divDivisors": [
+        2,
+        3,
+        4,
+        5,
+        10
+      ],
+      "divQuotientMin": 1,
+      "divQuotientMax": 10,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 2.16,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 49,
+      "operations": [
+        "add",
+        "subtract",
+        "multiply",
+        "divide"
+      ],
+      "addMaxSum": 20,
+      "addMinSum": 6,
+      "subMaxMinuend": 20,
+      "subMinResult": 1,
+      "subMinMinuend": 6,
+      "mulTables": [
+        2,
+        3,
+        4,
+        5,
+        10
+      ],
+      "mulFactorMin": 1,
+      "mulFactorMax": 10,
+      "divDivisors": [
+        2,
+        3,
+        4,
+        5,
+        10
+      ],
+      "divQuotientMin": 1,
+      "divQuotientMax": 10,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 2.18,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    },
+    {
+      "level": 50,
+      "operations": [
+        "add",
+        "subtract",
+        "multiply",
+        "divide"
+      ],
+      "addMaxSum": 20,
+      "addMinSum": 6,
+      "subMaxMinuend": 20,
+      "subMinResult": 1,
+      "subMinMinuend": 6,
+      "mulTables": [
+        2,
+        3,
+        4,
+        5,
+        10
+      ],
+      "mulFactorMin": 1,
+      "mulFactorMax": 10,
+      "divDivisors": [
+        2,
+        3,
+        4,
+        5,
+        10
+      ],
+      "divQuotientMin": 1,
+      "divQuotientMax": 10,
+      "questionCount": 5,
+      "lives": 3,
+      "fallSpeedMultiplier": 2.2,
+      "bubblesOnScreen": 5,
+      "showPictureHint": false
+    }
+  ]
+}
