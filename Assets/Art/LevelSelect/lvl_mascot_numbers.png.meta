@@ -1,0 +1,561 @@
+fileFormatVersion: 2
+guid: fc57b0ebd1db54ffeb26bdb7bdefb10e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6927316521541534831
+    second: lvl_mascot_numbers_0
+  - first:
+      213: -2026098091846700784
+    second: lvl_mascot_numbers_1
+  - first:
+      213: -3834517367163809880
+    second: lvl_mascot_numbers_2
+  - first:
+      213: -7845851976581691441
+    second: lvl_mascot_numbers_3
+  - first:
+      213: -7216807201095529400
+    second: lvl_mascot_numbers_4
+  - first:
+      213: -8633597707507755631
+    second: lvl_mascot_numbers_5
+  - first:
+      213: 1535631350960671530
+    second: lvl_mascot_numbers_6
+  - first:
+      213: -3338482826254300730
+    second: lvl_mascot_numbers_7
+  - first:
+      213: 2699211009598364870
+    second: lvl_mascot_numbers_8
+  - first:
+      213: -7544863032847057000
+    second: lvl_mascot_numbers_9
+  - first:
+      213: 2065909965605951166
+    second: lvl_mascot_numbers_10
+  - first:
+      213: -4232246733290504137
+    second: lvl_mascot_numbers_11
+  - first:
+      213: -3537128349968171395
+    second: lvl_mascot_numbers_12
+  - first:
+      213: 4985345949247177609
+    second: lvl_mascot_numbers_13
+  - first:
+      213: 8711147904869674031
+    second: lvl_mascot_numbers_14
+  - first:
+      213: -4516649247050586150
+    second: lvl_mascot_numbers_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lvl_mascot_numbers_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 599
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f648d218ca5c22060800000000000000
+      internalID: 6927316521541534831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_mascot_numbers_1
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 572
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011716b258ad1e3e0800000000000000
+      internalID: -2026098091846700784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_mascot_numbers_2
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 586
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af822d45ce09cac0800000000000000
+      internalID: -3834517367163809880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_mascot_numbers_3
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 580
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc74d87423fed1390800000000000000
+      internalID: -7845851976581691441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_mascot_numbers_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 572
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c483e3610c8db90800000000000000
+      internalID: -7216807201095529400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_mascot_numbers_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 556
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1959f56b0ac4f2880800000000000000
+      internalID: -8633597707507755631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_mascot_numbers_6
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 569
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2bc6fbd398af4510800000000000000
+      internalID: 1535631350960671530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_mascot_numbers_7
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 576
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9ce5cbe835ba1d0800000000000000
+      internalID: -3338482826254300730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_mascot_numbers_8
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 553
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc1fe8bc16857520800000000000000
+      internalID: 2699211009598364870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_mascot_numbers_9
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 555
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fbc28cb034b4790800000000000000
+      internalID: -7544863032847057000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_mascot_numbers_10
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 563
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6d1e50b269bac10800000000000000
+      internalID: 2065909965605951166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_mascot_numbers_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 543
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730896cf40a0445c0800000000000000
+      internalID: -4232246733290504137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_mascot_numbers_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 515
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7efe27918899eec0800000000000000
+      internalID: -3537128349968171395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_mascot_numbers_13
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 544
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9838f433ab18f2540800000000000000
+      internalID: 4985345949247177609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_mascot_numbers_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 485
+        width: 17
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c25a7add634e870800000000000000
+      internalID: 8711147904869674031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_mascot_numbers_15
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 499
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7a386a073a151c0800000000000000
+      internalID: -4516649247050586150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lvl_mascot_numbers_0: 6927316521541534831
+      lvl_mascot_numbers_1: -2026098091846700784
+      lvl_mascot_numbers_10: 2065909965605951166
+      lvl_mascot_numbers_11: -4232246733290504137
+      lvl_mascot_numbers_12: -3537128349968171395
+      lvl_mascot_numbers_13: 4985345949247177609
+      lvl_mascot_numbers_14: 8711147904869674031
+      lvl_mascot_numbers_15: -4516649247050586150
+      lvl_mascot_numbers_2: -3834517367163809880
+      lvl_mascot_numbers_3: -7845851976581691441
+      lvl_mascot_numbers_4: -7216807201095529400
+      lvl_mascot_numbers_5: -8633597707507755631
+      lvl_mascot_numbers_6: 1535631350960671530
+      lvl_mascot_numbers_7: -3338482826254300730
+      lvl_mascot_numbers_8: 2699211009598364870
+      lvl_mascot_numbers_9: -7544863032847057000
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
