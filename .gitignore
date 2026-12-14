@@ -12,7 +12,7 @@
 
 # Local-only folders (not part of the game)
 /Screenshots/
-/DesignPack/
+/DesignPack/_temp/
 
 # Asset meta data should only be ignored when the asset itself is ignored
 !/[Aa]ssets/**/*.meta
