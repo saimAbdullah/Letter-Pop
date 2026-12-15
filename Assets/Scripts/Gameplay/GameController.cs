@@ -41,6 +41,12 @@ namespace LetterPop
         int level, points;
         LevelInfo info;
         MathQuestion question;
+
+        /// <summary>Math sums always use one bold unicorn magenta, so they stand out on the rainbow.</summary>
+        static readonly Color MathColor = new Color32(0xE0, 0x2F, 0xA8, 255);
+
+        /// <summary>Colour of the big header text: Math keeps its unicorn colour, other modes follow the target.</summary>
+        Color HeaderColor => Mode == GameMode.MathLevels ? MathColor : LevelDatabase.PlaceholderColor(Word);
         bool finished;
 
         public int Level => level;
@@ -72,7 +78,7 @@ namespace LetterPop
                 Needed = Word = question.Answer.ToString();
                 foreach (int wrong in question.Distractors) choices.Add(wrong.ToString());
                 choices.Add(Needed);
-                wordBar.ShowPictureOnly(null, LevelDatabase.PlaceholderColor(Word), question.Text);
+                wordBar.ShowPictureOnly(null, MathColor, question.Text);
                 spawner.HighlightNeeded = false;
                 spawner.Configure(definition.fallSpeedMultiplier, definition.bubblesOnScreen);
                 StartCoroutine(MathStart(choices));
@@ -127,7 +133,7 @@ namespace LetterPop
         IEnumerator MathStart(List<string> choices)
         {
             var intro = numberIntro != null
-                ? numberIntro.Play(question.Text, LevelDatabase.PlaceholderColor(Word), null, wordBar.Icon)
+                ? numberIntro.Play(question.Text, MathColor, null, wordBar.Icon)
                 : null;
             return StartAfterIntro(intro, choices);
         }
@@ -226,7 +232,7 @@ namespace LetterPop
                 {
                     // The header letter leaves its place while it flies, and is back when it's done.
                     header.enabled = false;
-                    yield return numberIntro.ShowCaught(header.text, LevelDatabase.PlaceholderColor(Word), flyFrom, flyHeight);
+                    yield return numberIntro.ShowCaught(header.text, HeaderColor, flyFrom, flyHeight);
                     header.enabled = true;
                 }
             }

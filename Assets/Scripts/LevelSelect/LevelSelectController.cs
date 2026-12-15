@@ -22,7 +22,7 @@ namespace LetterPop
         [Tooltip("Loading screen shown between a level tap and the game.")]
         [SerializeField] string loadingScene = "Splash";
         [SerializeField] float loadingDuration = 1.2f;
-        [Tooltip("Mascot image; in Numbers it shows the penguin with 1 2 3 in the basket.")]
+        [Tooltip("Mascot image; in Numbers and Math it shows the penguin with 1 2 3 in the basket.")]
         [SerializeField] Image mascot;
         [SerializeField] Sprite numbersMascot;
 
@@ -43,7 +43,7 @@ namespace LetterPop
             Time.timeScale = 1f;
             var mode = GameController.RequestedMode;
             title.text = mode == GameMode.MathLevels ? "MATH" : mode.ToString().ToUpperInvariant();
-            if (mode == GameMode.Numbers && mascot != null && numbersMascot != null)
+            if ((mode == GameMode.Numbers || mode == GameMode.MathLevels) && mascot != null && numbersMascot != null)
             {
                 mascot.sprite = numbersMascot;
                 // Same width as the ABC penguin; the height follows this picture's (squarer) shape.
